@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Cabin", sans-serif;
+}
+.container{
+    width: 100%;
+    max-width: 1440px;
+    margin: auto;
+}
+body{
+    background: linear-gradient(rgb(240, 252, 240), rgb(198, 233, 233), rgb(217, 217, 255));
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 60px;
+    margin-top: 20px;
+}
+
+.left{
+    align-items: center;
+    font-size: 2rem;
+    color: rgb(19, 78, 53);
+}
+
+.nav-menu{
+    list-style: none;
+    display: flex;
+    gap: 60px;
+    font-size: .8rem;
+    color: rgb(129, 129, 129);
+}
+
+.navbtn{
+    padding: 10px 30px;
+    border-radius: 8px;
+    border: none;
+    background-color: rgb(19, 78, 53);
+    color: antiquewhite;
+    font-weight: 600;
+    
+}
+
+.main-box{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    margin-top: 30px;
+    background-color: rgb(244, 255, 248);
+    border-radius: 20px;
+    align-items: center;
+    box-shadow: 1px 2px 8px rgb(214, 214, 214);
+}
+.main-box-left{
+    margin-right: 40px;
+}
+
+.main-box-left img{
+    border-radius: 25px;
+}
+
+
+.main-box-right{
+    padding: 50px;
+}
+
+.r-head{
+    font-size: 1.5rem;
+    margin-top:1px ;
+    margin-bottom: 30px;
+}
+
+.r-medium{
+    display: block;
+    font-size: .8rem;
+    margin-bottom: 30px;
+    color: rgb(6, 52, 63);
+}
+
+.bookbtn{
+    font-weight: 600;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 5px;
+    color: antiquewhite;
+    background-color: rgb(19, 78, 53);
+}
